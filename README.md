@@ -22,10 +22,6 @@ Le Taquin est un puzzle à glissières : une grille de taille `n × m`, des tuil
 
 Le jeu propose deux interfaces au choix : une version **graphique 2D** (Swing) et une version **terminal**.
 
-| Puzzle mélangé | Puzzle résolu |
-|:---:|:---:|
-| ![mélangé](docs/puzzle-melange.png) | ![résolu](docs/puzzle-resolu.png) |
-
 ## ✨ Fonctionnalités
 
 - Grille de taille configurable (`n × m`)
